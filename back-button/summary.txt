@@ -1,0 +1,9 @@
+chat-tier              |   42x24 →   32x32
+favorites              |   42x24 →   32x32
+my-plan                |   42x24 →   32x32
+library                |   42x24 →   32x32
+library-storychats     |   34x20 →   32x32
+missions               |   42x24 →   32x32
+create-series          |   42x44 →   32x32
+edit-series            |   42x44 →   32x32
+create-character       |   42x24 →   32x32
